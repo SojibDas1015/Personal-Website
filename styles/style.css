@@ -34,7 +34,9 @@
     border: none;
     border-radius: 4px;
 }
-
+.align-text{
+    text-align: center;
+}
 /* shared */
 
 /* navbar start */
@@ -114,13 +116,51 @@
 
 /* about end */
 
+/* project start */
+.project{
+    background-color: #F8F9FC;
+    padding: 100px 0;
+    margin: 60px 0;
+}
+.project-title{
+    font-size: 2.1rem;
+    font-weight: 500;
+}
+.project-card{
+    max-width: 296px;
+    background-color: white;
+    padding: 16px;
+    border-radius: 15px;
+}
+.project-card img{
+    width: 100%;
+}
+.project-card-title{
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-top: 20px;
+}
+.project-card-description{
+    font-size: 0.8rem;
+    font-weight: 400;
+    margin-top: 9px;
+}
+.project-card-container{
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+    padding: 70px 0;
+}
+/* project end */
 
 /* media query */
 @media screen and (max-width: 576px) {
-    .hero-container {
+    .hero-container, .project-card-container {
         flex-direction: column;
     }
-
+    .project-card-container{
+        align-items: center;
+    }
     .hero-container {
         gap: 50px;
     }
