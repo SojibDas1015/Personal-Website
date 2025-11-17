@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.bebas-neue-regular {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.roboto {
+    font-family: "Roboto", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* shared */
+.websizing {
+    width: 80%;
+    max-width: 1159px;
+    margin: 0 auto;
+}
+
+/* shared */
+
+/* navbar start */
+.navbar {
+    padding: 29px 0;
+}
+
+.navbar-list {
+    display: flex;
+    gap: 32px;
+    justify-content: end;
+}
+
+.navbar-list li {
+    list-style: none;
+}
+
+.navbar-list li a {
+    text-decoration: none;
+    color: black;
+}
+
+/* navbar end */
