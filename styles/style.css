@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
-.bebas-neue-regular {
+.bebas {
     font-family: "Bebas Neue", sans-serif;
 }
 
@@ -19,6 +19,20 @@
     width: 80%;
     max-width: 1159px;
     margin: 0 auto;
+}
+
+.select-text {
+    color: #FF8367;
+}
+
+.primay-btn {
+    background: linear-gradient(60deg, rgba(255, 128, 99, 1), rgba(244, 96, 96, 1));
+    padding: 14px 44px;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: none;
+    border-radius: 4px;
 }
 
 /* shared */
@@ -40,7 +54,69 @@
 
 .navbar-list li a {
     text-decoration: none;
-    color: black;
+    color: #3C3C3C;
+    font-size: 0.8rem;
+    font-weight: 500;
 }
 
 /* navbar end */
+
+/* hero start */
+.hero-container {
+    display: flex;
+    align-items: center;
+    gap: 189px;
+    justify-content: space-between;
+}
+
+.hero-img {
+    width: 50%;
+}
+
+.hero-img img {
+    width: 100%;
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: 500;
+}
+
+.hero-description {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: #3E3E3E;
+    margin-top: 14px;
+}
+
+.hero-btn {
+    margin-top: 28px;
+}
+
+/* hero end */
+
+
+/* media query */
+@media screen and (max-width: 576px) {
+    .hero-container {
+        flex-direction: column;
+    }
+    .hero-container {
+        gap: 50px;
+    }
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-img {
+        width: 100%;
+    }
+    .hero-order-one{
+        order: 2;
+    }
+    .hero-order-tow{
+        order: 1;
+    }
+}
+
+/* media query */
